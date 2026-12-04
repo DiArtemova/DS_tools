@@ -72,11 +72,11 @@ df = pd.read_csv("AI_dataset.csv", sep=";", decimal=",", encoding="utf-8-sig")
 
 - pandas documentation
 
--- Indexing and selecting data https://pandas.pydata.org/docs/user_guide/indexing.html.
+- - Indexing and selecting data https://pandas.pydata.org/docs/user_guide/indexing.html.
 
--- MultiIndex / advanced indexing https://pandas.pydata.org/docs/user_guide/advanced.html.
+- - MultiIndex / advanced indexing https://pandas.pydata.org/docs/user_guide/advanced.html.
 
--- Working with missing data https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html.
+- - Working with missing data https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html.
 
 - Books
 -- McKinney, W. Python for Data Analysis, 3rd ed., O'Reilly. https://wesmckinney.com/book.
