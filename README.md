@@ -71,18 +71,18 @@ df = pd.read_csv("AI_dataset.csv", sep=";", decimal=",", encoding="utf-8-sig")
 ## References
 
 - pandas documentation
-- - Indexing and selecting data https://pandas.pydata.org/docs/user_guide/indexing.html.
-- - MultiIndex / advanced indexing https://pandas.pydata.org/docs/user_guide/advanced.html.
-- - Working with missing data https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html.
+ - Indexing and selecting data https://pandas.pydata.org/docs/user_guide/indexing.html.
+ - MultiIndex / advanced indexing https://pandas.pydata.org/docs/user_guide/advanced.html.
+ - Working with missing data https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html.
 
 - Books
--- McKinney, W. Python for Data Analysis, 3rd ed., O'Reilly. https://wesmckinney.com/book.
--- Géron, A. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow.
--- Little, R. J. A. and Rubin, D. B. Statistical Analysis with Missing Data.
--- van Buuren, S. Flexible Imputation of Missing Data. A practical guide to multiple imputation. 
+ - McKinney, W. Python for Data Analysis, 3rd ed., O'Reilly. https://wesmckinney.com/book.
+ - Géron, A. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow.
+ - Little, R. J. A. and Rubin, D. B. Statistical Analysis with Missing Data.
+ - van Buuren, S. Flexible Imputation of Missing Data. A practical guide to multiple imputation. 
 
 - For going further
--- scikit-learn: Imputation of missing values (covers SimpleImputer, IterativeImputer and KNNImputer, and marking imputed values) https://scikit-learn.org/stable/modules/impute.html
+ - scikit-learn: Imputation of missing values (covers SimpleImputer, IterativeImputer and KNNImputer, and marking imputed values) https://scikit-learn.org/stable/modules/impute.html
 
 
 ## Author
