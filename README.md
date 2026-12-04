@@ -8,7 +8,7 @@ The presentation has two parts:
 1. **Pandas indexes**: how labels keep your data aligned (Gapminder data).
 2. **Missing values**: how to detect, understand, handle and verify (AI usage data).
 
-## What you will learn
+## What you can learn
 
 - How pandas indexes keep your data aligned.
 - How to detect, understand and handle missing values.
