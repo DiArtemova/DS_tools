@@ -65,15 +65,17 @@ df = pd.read_csv("AI_dataset.csv", sep=";", decimal=",", encoding="utf-8-sig")
 
 ## Data sources
 
-- **Gapminder:** [describe how you loaded it, e.g. the `gapminder` package by
-  Jennifer Bryan, or the Gapminder website]
-- **AI usage dataset:** [(https://www.kaggle.com/datasets/eishatuzzuhra/ai-usage-and-impact-on-students-and-professionals)]
+- **Gapminder:** loaded from Jennifer Bryan's repository
+- **AI usage dataset:** loaded from Kaggle https://www.kaggle.com/datasets/eishatuzzuhra/ai-usage-and-impact-on-students-and-professionals
 
 ## References
 
 - pandas documentation
+
 -- Indexing and selecting data https://pandas.pydata.org/docs/user_guide/indexing.html.
+
 -- MultiIndex / advanced indexing https://pandas.pydata.org/docs/user_guide/advanced.html.
+
 -- Working with missing data https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html.
 
 - Books
