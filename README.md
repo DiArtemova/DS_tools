@@ -22,7 +22,7 @@ The presentation has two parts:
 | `Dataset_2.ipynb` | Part 2: missing values (AI usage dataset) |
 | `Dataset_1.csv` | Gapminder data, 1,704 rows x 6 columns |
 | `Dataset_2.csv` | AI usage data, 300 rows x 19 columns |
-| `My_presentation.pptx` | Presentation slides |
+| `Presentation_Index_Gaps.pdf` | Presentation slides |
 
 ## Part 1: Pandas indexes (Gapminder)
 
